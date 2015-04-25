@@ -5,6 +5,7 @@ Ok. We all here to learn aren't we? nah we learn things by doing real developmen
 
 
 1. **Login page using plate number and telephone number**
+ 1.1.
 
 2. **App can be stay in background and still operational**
 
