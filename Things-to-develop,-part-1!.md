@@ -4,8 +4,11 @@ Ok. We all here to learn aren't we? nah we learn things by doing real developmen
 ***
 
 
-1. **Login page using plate number and telephone number**
+1. <s>**Login page using plate number and telephone number**</s>
 
 2. **App can be stay in background and still operational**
 
-3. **Page to find the car number and buzz it if it can be found**
+3. **Page to find the car number**
+
+4. <s>**Show result of car found**</s>
+
