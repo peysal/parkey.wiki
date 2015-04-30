@@ -8,7 +8,7 @@ Ok. We all here to learn aren't we? nah we learn things by doing real developmen
 
 2. **App can be stay in background and still operational**
 
-3. **Page to find the car number**
+3. <s>**Page to find the car number**</s>
 
 4. <s>**Show result of car found**</s>
 
